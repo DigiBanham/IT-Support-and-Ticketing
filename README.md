@@ -57,4 +57,4 @@ All scenarios use ServiceNow Incident records; the access and onboarding request
 
 All cases are simulated, and faults in the network scenarios were introduced deliberately. Caller identity verification is assumed under organizational policy. For the identity tickets, authentication outcomes are recorded in the work notes; direct sign-in evidence and formal closure are not independently captured. No access approval or fulfillment is claimed for the escalated permission request.
 
-**Currently learning / in progress:** Service Catalog request fulfillment, request approvals, assignment-group routing, customer-facing updates, SLA awareness and additional ticket-based Windows endpoint troubleshooting. Future exercises will apply these workflows to additional technical support scenarios.
+**Currently learning / in progress:** Service Catalog request fulfillment, request approvals, assignment-group routing, customer-facing updates, SLA awareness, formal closure verification for the identity tickets and additional ticket-based Windows endpoint troubleshooting. Future exercises will apply these workflows to additional technical support scenarios.
