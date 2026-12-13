@@ -35,7 +35,7 @@ All scenarios use ServiceNow Incident records; the access and onboarding request
 - Investigated failed domain authentication using ADUC and documented password recovery and reported restoration of access.
 - Reproduced a password-reset denial outside the Help Desk account's delegated OU scope and escalated for authorization review without modifying permissions.
 - Provisioned a new Sales OU domain account with a mandatory password change at first sign-in and recorded the fulfillment outcome.
-- Traced a multi-user connectivity report to a stopped DHCP Server service, restored it and confirmed a client lease renewal.
+- Investigated a connectivity report that pointed to shared infrastructure, traced it to a stopped DHCP Server service, restored the service and confirmed a client lease renewal.
 - Diagnosed a workstation APIPA address over PowerShell Remoting, renewed its DHCP lease and verified the result against the DHCP scope, default gateway and DNS resolution.
 - Documented diagnostic findings, remediation, escalation decisions and user-reported authentication outcomes.
 
