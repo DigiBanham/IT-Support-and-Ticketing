@@ -12,8 +12,6 @@ I manage simulated support records in ServiceNow and perform the associated tech
 | Incidents recorded as Resolved or Closed | 3 |
 | Access requests escalated to Tier 2 (In Progress) | 1 |
 | Onboarding requests with fulfillment recorded | 1 |
-| Documentation modules | 2 |
-| Screenshots embedded / retained | 22 / 24 |
 
 All scenarios use ServiceNow Incident records; the access and onboarding requests have not yet been implemented through a dedicated Service Catalog workflow.
 
