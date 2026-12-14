@@ -12,8 +12,6 @@ I manage simulated support records in ServiceNow and perform the associated tech
 | Incidents recorded as Resolved or Closed | 3 |
 | Access requests escalated to Tier 2 (In Progress) | 1 |
 | Onboarding requests with fulfillment recorded | 1 |
-| Documentation modules | 2 |
-| Screenshots embedded / retained | 22 / 24 |
 
 All scenarios use ServiceNow Incident records; the access and onboarding requests have not yet been implemented through a dedicated Service Catalog workflow.
 
@@ -35,7 +33,7 @@ All scenarios use ServiceNow Incident records; the access and onboarding request
 - Investigated failed domain authentication using ADUC and documented password recovery and reported restoration of access.
 - Reproduced a password-reset denial outside the Help Desk account's delegated OU scope and escalated for authorization review without modifying permissions.
 - Provisioned a new Sales OU domain account with a mandatory password change at first sign-in and recorded the fulfillment outcome.
-- Traced a multi-user connectivity report to a stopped DHCP Server service, restored it and confirmed a client lease renewal.
+- Investigated a connectivity report that pointed to shared infrastructure, traced it to a stopped DHCP Server service, restored the service and confirmed a client lease renewal.
 - Diagnosed a workstation APIPA address over PowerShell Remoting, renewed its DHCP lease and verified the result against the DHCP scope, default gateway and DNS resolution.
 - Documented diagnostic findings, remediation, escalation decisions and user-reported authentication outcomes.
 
